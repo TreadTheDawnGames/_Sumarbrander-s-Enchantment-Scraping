@@ -1,0 +1,2 @@
+execute as @a if items entity @s container.* *[custom_data={extract:true}] run function escrape:extract_enchantments
+execute as @a if items entity @s container.* *[custom_data={remove_curse:true}] run function escrape:remove_curses

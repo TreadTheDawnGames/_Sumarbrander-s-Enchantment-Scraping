@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:book",
+  "base": "#minecraft:enchantable/weapon",
+  "addition": "minecraft:lapis_lazuli",
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "components": { "minecraft:custom_data": { "extract": true } }
+
+  }
+}
