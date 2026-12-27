@@ -1,14 +1,9 @@
 # _Sumarbrander's Enchantment Scraping 
-Accurate discription coming soon to a README near you!
+This pack aims to restore the loot value of Enchanted Armor by allowing their enchantments to be scraped onto a book. But the cost of doing so adds a random curse to the book.
 
-This pack aims to restore the loot value of Enchanted Armor by allowing their enchantments to be scraped onto a book. But the cost of doing so adds a random curse to the book. Curses can be removed by combining the book and silver.
+Matcha Flavoured Minecraft rebalances a lot in the game, including the removal of levels. I believe that was an overall terriffic call, but the rebalance didn't consider the loot value of enchanted armor would be effectively negated by removing one of the main purposes of grindstones: to let the player get a little XP for finding enchanted armors.
 
-
-Ever find yourself in the dark, dreary caves and need a light to brighten your day?<br>
-`Right, but that's what placing a torch is for!` <br>
-Do <i>you</i> have 300 extra torches lying around? Yes? Good for you. Go do that if you want.
-
-This datapack aims to make spontanious cave exploration easier, so you don't have to go prepare torches, glowstone, or other light equipment for caving, especially when used in conjunction with klei_wright's [Matcha Flavored Minecraft](https://modrinth.com/datapack/matcha-flavoured/versions). In that pack, caves are pitch black and unless you place a torch (or have a client-side light mod) it's impossible to see. I decided to make this datapack because I was tired of having to swap between my shield and torches to see. 
+This datapack aims to make armor, tools, weapons, and other enchanted gear worth looting again when playing klei_wright's [Matcha Flavored Minecraft](https://modrinth.com/datapack/matcha-flavoured/versions) by introducing a way to scrape the enchantments off of gear for reuse on new gear at the cost of some silver.
 
 This pack is made for Minecraft 26.2
 
