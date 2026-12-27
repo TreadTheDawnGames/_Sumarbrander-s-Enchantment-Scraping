@@ -1,0 +1,3 @@
+$execute if items entity @s container.$(slot) *[minecraft:stored_enchantments~[{enchantments:"minecraft:binding_curse"}]] run return run function escrape:remove_enchant/binding with storage escrape:debug currentSlot
+$execute if items entity @s container.$(slot) *[minecraft:stored_enchantments~[{enchantments:"minecraft:vanishing_curse"}]] run return run function escrape:remove_enchant/vanishing with storage escrape:debug currentSlot
+$execute if items entity @s container.$(slot) *[minecraft:stored_enchantments~[{enchantments:"nova_structures:conductivity_curse"}]] run return run function escrape:remove_enchant/conductivity with storage escrape:debug currentSlot

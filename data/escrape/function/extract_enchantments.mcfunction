@@ -12,5 +12,11 @@ data modify storage escrape:extract args.ench set from storage escrape:extract i
 #replace the item in the slop with a book with all the enchantments
 function escrape:convert with storage escrape:extract args
 
+execute store result score @s escrape.foreach_enchant run data get storage escrape:extract args.ench
+tellraw @a {score:{name:"*",objective:"escrape.foreach_enchant"}}
+
+function escrape:loops/curse_once_for_each_enchant with storage escrape:extract args
+
+# say thinging
 # run a command to add a curse to the book
-function escrape:enchant_with_curse with storage escrape:extract args
+# function escrape:add_enchant/single_curse with storage escrape:extract args

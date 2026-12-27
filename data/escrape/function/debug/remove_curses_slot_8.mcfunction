@@ -1,1 +1,0 @@
-function escrape:remove_enchant/all {slot:"8"}
