@@ -7,7 +7,9 @@ data modify storage escrape:cursed_extract cursed_args.slot set from storage esc
 # tellraw @a {storage:"escrape:cursed_extract", "nbt":"cursed_item"}
 # tellraw @a {storage:"escrape:cursed_extract", "nbt":"cursed_args"}
 
-function escrape:remove_enchant/all with storage escrape:cursed_extract cursed_args
+function escrape:remove_enchant/single_curse with storage escrape:cursed_extract cursed_args
+
+
 
 #make sure this only runs once by flipping the remove_curse flag to false
 function escrape:remove_tag with storage escrape:cursed_extract cursed_args
