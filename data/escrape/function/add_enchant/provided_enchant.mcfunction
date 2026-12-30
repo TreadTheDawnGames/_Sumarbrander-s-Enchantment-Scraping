@@ -1,1 +1,2 @@
+# Forces the provided $(enchant_id) onto the item held at the provided $(slot) index
 $item modify entity @s container.$(slot) {function:"minecraft:set_enchantments",enchantments:{"$(enchant_id)":1},add:true}

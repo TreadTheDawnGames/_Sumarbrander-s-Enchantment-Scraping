@@ -13,7 +13,7 @@ data modify storage escrape:extract args.ench set from storage escrape:extract i
 function escrape:convert with storage escrape:extract args
 
 execute store result score @s escrape.foreach_enchant run data get storage escrape:extract args.ench
-tellraw @a {score:{name:"*",objective:"escrape.foreach_enchant"}}
+# tellraw @a {score:{name:"*",objective:"escrape.foreach_enchant"}}
 
 function escrape:loops/curse_once_for_each_enchant with storage escrape:extract args
 
