@@ -1,10 +1,12 @@
-# tellraw @a "Removing curses"
+tellraw @a "Removing curses"
 
 data modify storage escrape:cursed_extract cursed_item set from entity @s Inventory[{components:{"minecraft:custom_data":{remove_curse:true}}}]
 # store the item's current slot in the args component
 data modify storage escrape:cursed_extract cursed_args.slot set from storage escrape:cursed_extract cursed_item.Slot
 
-function escrape:remove_enchant/single_curse with storage escrape:cursed_extract cursed_args
+
+execute store result score @s escrape.foreach_enchant run data get storage escrape:data supported_curse_count
+function escrape:loops/remove_one_present_curse with storage escrape:cursed_extract cursed_args
 
 
 
