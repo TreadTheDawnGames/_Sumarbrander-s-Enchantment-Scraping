@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:turtle_scute"
+  ],
+  "result": {
+    "components": {
+      "!entity_data":{},
+			"minecraft:enchantment_glint_override": true,
+			"minecraft:rarity": "rare"
+		},
+    "count": 9,
+    "id": "minecraft:copper_golem_spawn_egg"
+  }
+}

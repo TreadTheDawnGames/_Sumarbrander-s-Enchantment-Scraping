@@ -2,7 +2,7 @@
   "type": "minecraft:smithing_transform",
   "template": "minecraft:book",
   "base": "enchanted_book",
-  "addition": "minecraft:prismarine_crystals",
+  "addition": "minecraft:copper_golem_spawn_egg",
   "result": {
     "id": "minecraft:enchanted_book",
     "components": { "minecraft:custom_data": { "remove_curse": true } }
